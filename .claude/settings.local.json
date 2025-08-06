@@ -1,9 +1,6 @@
 {
   "permissions": {
-    "allow": [
-      "Bash(gh repo view:*)",
-      "Bash(gh api:*)"
-    ],
+    "allow": ["Bash(gh repo view:*)", "Bash(gh api:*)"],
     "deny": []
   }
 }
