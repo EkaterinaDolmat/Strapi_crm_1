@@ -1,14 +1,16 @@
-"use client";
-import Image from "next/image";
-import React, { useState } from "react";
+'use client';
+
 import {
-  motion,
-  useTransform,
   AnimatePresence,
+  motion,
   useMotionValue,
   useSpring,
-} from "framer-motion";
-import { strapiImage } from "@/lib/strapi/strapiImage";
+  useTransform,
+} from 'framer-motion';
+import Image from 'next/image';
+import React, { useState } from 'react';
+
+import { strapiImage } from '@/lib/strapi/strapiImage';
 
 export const AnimatedTooltip = ({
   items,
@@ -57,7 +59,7 @@ export const AnimatedTooltip = ({
                   y: 0,
                   scale: 1,
                   transition: {
-                    type: "spring",
+                    type: 'spring',
                     stiffness: 260,
                     damping: 10,
                   },
@@ -66,7 +68,7 @@ export const AnimatedTooltip = ({
                 style={{
                   translateX: translateX,
                   rotate: rotate,
-                  whiteSpace: "nowrap",
+                  whiteSpace: 'nowrap',
                 }}
                 className="absolute -top-16 -left-1/2 translate-x-1/2 flex text-xs  flex-col items-center justify-center rounded-md bg-black z-50 shadow-xl px-4 py-2"
               >
