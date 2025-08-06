@@ -1,0 +1,2 @@
+cd next && yarn build
+cd ../strapi && yarn build
